@@ -36,3 +36,9 @@ Badisa Udaya Sri
 
 ## Company
 CodeAlpha
+
+## Video Explanation
+
+Watch my Task 2 Phishing Awareness Training presentation:
+
+[Click here to watch the video](https://youtu.be/Vh-tUVLIZt0)
